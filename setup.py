@@ -198,7 +198,7 @@ extras_require = {
         "ray[train]>=2.52.1",
     ],
     "vllm": [
-        "vllm==0.10.0",
+        "vllm==0.20.0",
     ],
     "llmcompressor": [
         "llmcompressor==0.5.1",
